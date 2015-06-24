@@ -7,6 +7,6 @@
 The above steps will keep on polling every few minutes (decide on time interval) - this should be configurable by properties file.
 
 Technology -
-Spring Framework
-Postgres
-MongoDB
+1. Spring Framework  
+2. Postgres
+3. MongoDB
