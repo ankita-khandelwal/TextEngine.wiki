@@ -4,9 +4,9 @@
 2. Analyze/Filter the feeds based on natural processing language
 3. Persist the prominent information in the database  
 
-The above steps will keep on polling every few minutes (decide on time interval) - this should be configurable by properties file.
+The above steps will keep on polling every few minutes (decide on time interval) - this should be configurable by properties file.  
 
-Technology -
+Technology -  
 1. Spring Framework  
-2. Postgres
-3. MongoDB
+2. Postgres  
+3. MongoDB  
