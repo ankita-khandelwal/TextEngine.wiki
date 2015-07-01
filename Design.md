@@ -10,3 +10,6 @@ Technology -
 1. Spring Framework  
 2. Postgres  
 3. MongoDB  
+
+Twitter Documentation that can be used-  
+https://dev.twitter.com/streaming/overview
