@@ -10,4 +10,6 @@ https://dev.twitter.com/streaming/reference/post/statuses/filter
 Twitter Libraries -  
 1. hbc - https://github.com/twitter/hbc  
 2. Twitter4J - http://twitter4j.org/en/index.html  
-3. Create our own Apache Http Client to use Twitter Streaming APIs  
+3. java-twitter - https://code.google.com/p/java-twitter/  
+4. JTwitter - http://www.winterwell.com/software/jtwitter.php  
+5. Create our own Apache Http Client to use Twitter Streaming APIs  
