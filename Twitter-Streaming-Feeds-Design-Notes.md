@@ -6,3 +6,8 @@ We have 3 kind of streamings -
 3. Site Streams - The multi-user version of user streams. Site streams are intended for servers which must connect to Twitter on behalf of many users.  
 As from above explainations, we can use public streams and use its POST API -  
 https://dev.twitter.com/streaming/reference/post/statuses/filter  
+
+Twitter Libraries -  
+1. hbc - https://github.com/twitter/hbc  
+2. Twitter4J - http://twitter4j.org/en/index.html  
+3. Create our own Apache Http Client to use Twitter Streaming APIs  
