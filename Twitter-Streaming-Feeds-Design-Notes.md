@@ -13,3 +13,5 @@ Twitter Libraries -
 3. java-twitter - https://code.google.com/p/java-twitter/  
 4. JTwitter - http://www.winterwell.com/software/jtwitter.php  
 5. Create our own Apache Http Client to use Twitter Streaming APIs  
+
+Among all the libraries, 3 and 4 are bit outdated and not used so much by devs. Going along with 1 and 2. Since hbc is built upon twitter4J, we will be currently going with hbc.
