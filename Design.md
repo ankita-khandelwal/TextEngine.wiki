@@ -8,5 +8,6 @@ The above steps will keep on polling every few minutes (decide on time interval)
 
 Technology -  
 1. Postgres  
-2. MongoDB 
-3. hbc library for Twitter Streaming 
+2. MongoDB  
+3. hbc library for Twitter Streaming  
+4. Spring Data
